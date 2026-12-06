@@ -1,0 +1,12 @@
+{
+  "network": "TORCH",
+  "tld": ".torch",
+  "updated_at": "2026-12-06T11:55:40Z",
+  "records": {
+    "core.torch": "https://torch-cloud-api.rh22042010.workers.dev/site/core",
+    "git.torch": "https://rh-devlab.github.io/torch-dns/forge.html",
+    "home.torch": "https://example.com",
+    "host.torch": "https://rh-devlab.github.io/torch-dns/portal.html",
+    "torch.torch": "https://torch-cloud-api.rh22042010.workers.dev/site/torch"
+  }
+}
